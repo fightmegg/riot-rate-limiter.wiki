@@ -1,4 +1,5 @@
 * [Rate Limiter](https://github.com/fightmegg/riot-rate-limiter/wiki/Rate-Limiter)
+* [429 Responses](https://github.com/fightmegg/riot-rate-limiter/wiki/429-Reponses)
 * [FAQs](https://github.com/fightmegg/riot-rate-limiter/wiki/FAQ)
 
 
