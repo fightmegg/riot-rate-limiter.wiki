@@ -26,7 +26,7 @@ With this information we can **synchronize** our requests and rate limiters to m
 2. Get our local rate-limiters limits for both App and Method (otherwise known as our `resevoir`)
 3. Get the total number of requests currently being executed
 4. Perform a the calculation: `Math.min(resevoir, rateLimit - requests in flight)`
-5. Update our resevoir with the value returned for the calculation above
+5. Update our resevoir with the value returned from the calculation above
 
 A psuedo-code representation of this is provided below:
 
