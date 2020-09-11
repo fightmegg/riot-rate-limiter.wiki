@@ -1,5 +1,3 @@
-**NB: This is a planned feature, and is not implemented yet**
-
 #### Motivation
 
 Whilst you would generally want the rate-limiter to retry requests that return a `429` status, it makes sense that you would want to limit the number of retires, just incase the rate-limiter only every receives `429s` (potentially due to some infrastructure issue on Riots end).
