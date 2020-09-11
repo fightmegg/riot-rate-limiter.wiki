@@ -1,5 +1,3 @@
-**NB: This is a planned feature, and is not implemented yet**
-
 #### Motivation
 
 For small projects etc, it make sense to only have 1 request being sent at a time, usually we are not concerned with a long running request preventing others from being sent.
