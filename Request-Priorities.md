@@ -1,5 +1,3 @@
-**NB: This is a planned feature, and is currently not implemented**
-
 #### Motivation
 
 Generally all requests to the Riot API are equal, and thus are treated as such. When you make several requests, they are queued and executed in the order you made them. 
