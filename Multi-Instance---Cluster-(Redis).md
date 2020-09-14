@@ -5,7 +5,7 @@ Often you will have multiple servers / services interacting with the Riot API, a
 
 #### Usage
 
-In order to use Redis as a shared global store, we must pass in our `Redis` connection details & set `datastore` to be `redis` or `ioredis`:
+In order to use Redis as a shared global store, we must pass in our `Redis` connection details & set `datastore` to be `ioredis`:
 
 ```ts
 const limiter = new RiotRateLimiter({ 
